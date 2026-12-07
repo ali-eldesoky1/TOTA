@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="author" content="Ali" />
+    <meta name="description" content="حكاية علي وتوتا" />
+
+    <title>ALI × TOTA | حكايتنا</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Floating Background -->
+    <div class="floating-elements" id="floatingElements"></div>
+
+    <!-- Login Screen -->
+    <div class="login-screen" id="loginScreen">
+      <div class="login-card">
+        <div class="login-decoration">
+          <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <span class="login-small">𝑨𝒍𝒊 <span>❀</span> 𝑻𝒐𝒕𝒂</span>
+
+        <h1>𝑨𝒍𝒊 <span>♡</span> 𝑻𝒐𝒕𝒂</h1>
+
+        <p class="login-description">عالم صغير خاص بينا.</p>
+
+        <form id="loginForm">
+          <div class="password-box">
+            <i class="fa-solid fa-lock"></i>
+
+            <input
+              type="password"
+              id="passwordInput"
+              placeholder="كلمة المرور"
+              autocomplete="off"
+              required
+            />
+
+            <button type="button" id="togglePassword">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+
+          <p class="login-error" id="loginError">كلمة المرور غير صحيحة!</p>
+
+          <button type="submit" class="login-btn">
+            <span>ادخلي عالمنا</span>
+
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+        </form>
+
+        <div class="login-footer">
+          <i class="fa-solid fa-heart"></i>
+          <span>𝑰 𝑳𝒐𝒗𝒆 𝒀𝒐𝒖 𝑻𝒐𝒕𝒂</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Loading -->
+    <div class="loader" id="loader">
+      <div class="loader-heart">
+        <i class="fa-solid fa-heart"></i>
+      </div>
+
+      <h2>𝑨𝒍𝒊 <span>×</span> 𝑻𝒐𝒕𝒂</h2>
+
+      <p>𝑷𝒓𝒆𝒑𝒂𝒓𝒊𝒏𝒈 𝑶𝒖𝒓 𝑳𝒊𝒕𝒕𝒍𝒆 𝑾𝒐𝒓𝒍𝒅...</p>
+    </div>
+
+    <!-- Website -->
+    <div class="website" id="website">
+      <!-- Header -->
+      <header>
+        <nav>
+          <a href="#home" class="logo"> 𝑨𝒍𝒊 <span>♡</span> 𝑻𝒐𝒕𝒂 </a>
+
+          <div class="nav-actions">
+            <button id="themeBtn" aria-label="تغيير المظهر">
+              <i class="fa-solid fa-sun"></i>
+            </button>
+
+            <button id="musicBtn" aria-label="تشغيل الموسيقى">
+              <i class="fa-solid fa-volume-high"></i>
+            </button>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <!-- Hero -->
+        <section class="hero" id="home">
+          <div class="hero-content reveal">
+            <span class="hero-label">
+              <i class="fa-solid fa-heart"></i>
+              𝑨 𝑺𝑻𝑶𝑹𝒀 𝑾𝑹𝑰𝑻𝑻𝑬𝑵 𝑾𝑰𝑻𝑯 𝑳𝑶𝑽𝑬
+            </span>
+
+            <h1>
+              أنتِ أجمل
+
+              <span>تفاصيل حكايتي</span>
+            </h1>
+
+            <p>
+              في عالم مليان ناس، فيه شخص واحد بيكون له مكان مختلف تمامًا. شخص
+              وجوده بيضيف للحياة معنى أجمل.
+            </p>
+
+            <a href="#story" class="main-btn">
+              ابدئي حكايتنا
+              <i class="fa-solid fa-arrow-left"></i>
+            </a>
+
+            <div class="hero-info">
+              <span>
+                <i class="fa-solid fa-heart"></i>
+                𝑨𝒍𝒊
+              </span>
+
+              <span class="hero-divider">❀</span>
+
+              <span>
+                𝑻𝒐𝒕𝒂
+                <i class="fa-solid fa-heart"></i>
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-decoration">
+            <div class="big-heart">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <span class="decoration-text"> 𝒀𝑶𝑼 𝑨𝑹𝑬 𝑺𝑷𝑬𝑪𝑰𝑨𝑳 </span>
+
+            <span class="small-heart heart-one">
+              <i class="fa-solid fa-heart"></i>
+            </span>
+
+            <span class="small-heart heart-two">
+              <i class="fa-solid fa-heart"></i>
+            </span>
+          </div>
+
+          <div class="scroll-down">
+            <span></span>
+            مرري للأسفل
+          </div>
+        </section>
+
+        <!-- Story -->
+        <section class="story section" id="story">
+          <div class="section-heading reveal">
+            <span>01-𝑶𝑼𝑹 𝑺𝑻𝑶𝑹𝒀</span>
+
+            <h2>
+              حكايتنا
+              <span>مع بعض</span>
+            </h2>
+
+            <p>بعض الحكايات مش محتاجة صور علشان تفضل في الذاكرة.</p>
+          </div>
+
+          <div class="story-card reveal">
+            <div class="card-icon">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <span class="card-label">𝑻𝑯𝑬 𝑩𝑬𝑮𝑰𝑵𝑵𝑰𝑵𝑮</span>
+
+            <h3>من هنا بدأت الحكاية</h3>
+
+            <p>
+              مش عارف إزاي أوصف كل حاجة، لكن وجودك خلّى تفاصيل كتير في حياتي
+              مختلفة. بقيت أشوف الجمال في الحاجات البسيطة، وأقدّر اللحظات
+              الصغيرة اللي بتجمعنا. وجودك مش مجرد تفصيلة عادية، لكنه جزء جميل من
+              حكايتي، وكل يوم بيعدّي بيخليني أقدّر وجودك أكتر.
+            </p>
+
+            <span class="signature">𝑨𝒍𝒊 ♡ 𝑻𝒐𝒕𝒂</span>
+          </div>
+        </section>
+
+        <!-- Reasons -->
+        <section class="reasons section" id="reasons">
+          <div class="section-heading reveal">
+            <span>02-𝑹𝑬𝑨𝑺𝑶𝑵𝑺</span>
+
+            <h2>
+              ليه
+              <span>أنتِ بالذات؟</span>
+            </h2>
+
+            <p>في حاجات كتير تستحق إنها تتقال.</p>
+          </div>
+
+          <div class="reasons-grid">
+            <div class="reason-card reveal">
+              <span class="reason-icon">
+                <i class="fa-solid fa-heart"></i>
+              </span>
+
+              <span class="reason-number">01</span>
+
+              <h3>وجودك</h3>
+
+              <p>لأن وجودك لوحده بيخلي اليوم أحلى.</p>
+            </div>
+
+            <div class="reason-card reveal">
+              <span class="reason-icon">
+                <i class="fa-solid fa-star"></i>
+              </span>
+
+              <span class="reason-number">02</span>
+
+              <h3>تفاصيلك</h3>
+
+              <p>لأن أبسط تفاصيلك ليها معنى كبير.</p>
+            </div>
+
+            <div class="reason-card reveal">
+              <span class="reason-icon">
+                <i class="fa-regular fa-face-smile"></i>
+              </span>
+
+              <span class="reason-number">03</span>
+
+              <h3>ضحكتك</h3>
+
+              <p>لأن في حاجات صغيرة بتقدر تغيّر يوم كامل.</p>
+            </div>
+
+            <div class="reason-card reveal">
+              <span class="reason-icon">
+                <i class="fa-solid fa-infinity"></i>
+              </span>
+
+              <span class="reason-number">04</span>
+
+              <h3>أنتِ</h3>
+
+              <p>لأنك مش محتاجة تكوني حد تاني.</p>
+            </div>
+
+            <div class="reason-card reveal">
+              <span class="reason-icon">
+                <i class="fa-solid fa-sun"></i>
+              </span>
+
+              <span class="reason-number">05</span>
+
+              <h3>طريقتك</h3>
+
+              <p>لأن لكل حاجة بتعمليها طابع خاص.</p>
+            </div>
+
+            <div class="reason-card reveal">
+              <span class="reason-icon">
+                <i class="fa-solid fa-gem"></i>
+              </span>
+
+              <span class="reason-number">06</span>
+
+              <h3>قيمتك</h3>
+
+              <p>لأنك شخص مميز ومكانتك كبيرة.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Quote -->
+        <section class="quote-section section">
+          <div class="quote-card reveal">
+            <i class="fa-solid fa-quote-right"></i>
+
+            <h2>
+              مش كل الناس بتعدّي في حياتنا وتسيب أثر، فيه ناس وجودها نفسه بيكون
+              أجمل حكاية.
+            </h2>
+
+            <span>𝑨𝒍𝒊 ♡ 𝑻𝒐𝒕𝒂</span>
+          </div>
+        </section>
+
+        <!-- Memories -->
+        <section class="memories section" id="memories">
+          <div class="section-heading reveal">
+            <span>03-𝑴𝑬𝑴𝑶𝑹𝑰𝑬𝑺</span>
+
+            <h2>
+              تفاصيل
+              <span>مش بتتنسي</span>
+            </h2>
+
+            <p>مش كل الذكريات محتاجة صور علشان نحتفظ بيها.</p>
+          </div>
+
+          <div class="memories-grid">
+            <div class="memory-card reveal">
+              <i class="fa-solid fa-clock"></i>
+
+              <h3>لحظاتنا</h3>
+
+              <p>كل لحظة جميلة بتفضل موجودة في الذاكرة.</p>
+            </div>
+
+            <div class="memory-card reveal">
+              <i class="fa-solid fa-comments"></i>
+
+              <h3>كلامنا</h3>
+
+              <p>حتى أبسط المحادثات ممكن تبقى ذكرى جميلة.</p>
+            </div>
+
+            <div class="memory-card reveal">
+              <i class="fa-solid fa-heart"></i>
+
+              <h3>تفاصيلنا</h3>
+
+              <p>الحاجات الصغيرة ساعات بتكون هي الأجمل.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Counter -->
+        <section class="counter section">
+          <div class="section-heading reveal">
+            <span>04-𝑶𝑼𝑹 𝑻𝑰𝑴𝑬</span>
+
+            <h2>
+              الوقت
+              <span>مع بعض</span>
+            </h2>
+
+            <p>كل لحظة ليها حكاية.</p>
+          </div>
+
+          <div class="counter-card reveal">
+            <div class="counter-heart">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <p>من يوم ما بدأت حكايتنا</p>
+
+            <div class="counter-grid">
+              <div>
+                <strong id="days">0</strong>
+                <span>يوم</span>
+              </div>
+
+              <div>
+                <strong id="hours">00</strong>
+                <span>ساعة</span>
+              </div>
+
+              <div>
+                <strong id="minutes">00</strong>
+                <span>دقيقة</span>
+              </div>
+
+              <div>
+                <strong id="seconds">00</strong>
+                <span>ثانية</span>
+              </div>
+            </div>
+
+            <span class="counter-footer"> EVERY SENCOND IS SPECIAL </span>
+          </div>
+        </section>
+
+        <!-- Message -->
+        <section class="message section" id="message">
+          <div class="section-heading reveal">
+            <span>05 - 𝑺𝑷𝑬𝑪𝑰𝑨𝑳 𝑴𝑨𝑺𝑺𝑨𝑮𝑬E</span>
+
+            <h2>
+              رسالة
+              <span>ليكي</span>
+            </h2>
+
+            <p>في كلام كتير نفسي أقولهولك.</p>
+          </div>
+
+          <div class="message-card reveal">
+            <span class="message-heart">
+              <i class="fa-solid fa-envelope"></i>
+            </span>
+
+            <h3>إلى روح قلبي</h3>
+
+            <p id="typingText"></p>
+
+            <button id="showMessage" class="main-btn">
+              افتحي رسالتك
+              <i class="fa-solid fa-envelope-open"></i>
+            </button>
+          </div>
+        </section>
+
+        <!-- Promise -->
+        <section class="promise section">
+          <div class="promise-card reveal">
+            <span>
+              <i class="fa-solid fa-infinity"></i>
+            </span>
+
+            <h2>حاجة نفسي تفضلي فاكراها</h2>
+
+            <p>
+              إنك شخص غالي، وإن كل لحظة حلوة بتضيفيها لحياتي ليها قيمة كبيرة
+              عندي.
+            </p>
+
+            <div class="promise-signature">𝑨𝒍𝒊 ♡ 𝑻𝒐𝒕𝒂</div>
+          </div>
+        </section>
+
+        <!-- Surprise -->
+        <section class="surprise section">
+          <div class="surprise-card reveal">
+            <span class="surprise-icon">
+              <i class="fa-solid fa-gift"></i>
+            </span>
+
+            <h2>لسه في مفاجأة صغيرة</h2>
+
+            <p>فيه حاجة أخيرة نفسي أقولها ليكي.</p>
+
+            <button id="surpriseBtn" class="main-btn">
+              اكتشفي المفاجأة
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </button>
+
+            <div id="surpriseText" class="hidden">
+              <h3>حابب أقولك حاجة من قلبي</h3>
+
+              <p>ربنا ما يحرمنيش منك أبدًا، وتفضلي دايمًا بخير وسعادة.</p>
+
+              <i class="fa-solid fa-heart"></i>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer>
+        <h2>𝑨𝒍𝒊 <span>♡</span> 𝑻𝒐𝒕𝒂</h2>
+
+        <div class="footer-social">
+          <i class="fa-solid fa-heart"></i>
+
+          <span>𝑰 𝑳𝒐𝒗𝒆 𝒀𝒐𝒖 𝑻𝒐𝒕𝒂</span>
+
+          <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <small></small>
+      </footer>
+
+      <!-- Top Button -->
+      <button id="topBtn" aria-label="العودة للأعلى">
+        <i class="fa-solid fa-arrow-up"></i>
+      </button>
+    </div>
+
+    <!-- Music -->
+    <audio id="backgroundMusic" loop>
+      <source src="music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
